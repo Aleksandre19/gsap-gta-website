@@ -25,7 +25,7 @@ const Final = () => {
         end: '90% top',
         scrub: true,
       }
-    })
+    });
 
     tl.to('.final-content', { opacity: 1, duration: 1, scale: 1, ease: 'power1.inOut' });
 
